@@ -2,3 +2,4 @@
 wrangler.jsonc
 _redirects
 .assetsignore
+atproto-did-worker

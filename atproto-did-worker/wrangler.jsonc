@@ -1,0 +1,11 @@
+{
+  "name": "tism-atproto-did-resolver",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-31",
+  "routes": [
+    {
+      "pattern": "*.tism.social/.well-known/atproto-did",
+      "zone_name": "tism.social"
+    }
+  ]
+}
