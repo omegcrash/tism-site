@@ -1,0 +1,20 @@
+{
+  "display": "standalone",
+  "lang": "en",
+  "name": "TISM",
+  "short_name": "TISM",
+  "start_url": "/?utm_source=web_app_manifest",
+  "theme_color": "#14A894",
+  "related_applications": [
+    {
+      "platform": "itunes",
+      "id": "social.tism.app"
+    },
+    {
+      "platform": "play",
+      "url": "http://play.google.com/store/apps/details?id=social.tism.app",
+      "id": "social.tism.app"
+    }
+  ],
+  "prefer_related_applications": true
+}
